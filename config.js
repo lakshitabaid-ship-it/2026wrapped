@@ -41,15 +41,13 @@ const CONFIG = {
     subtitle: "Our shared goals this New Year",
     items: [
       "Watch a sunset together",
-      "Take a surprise weekend trip",
-      "Make a full meal from scratch",
-      "Redo our very first outing",
-      "Pick out outfits for each other",
-      "Go on a trek and camp out",
-      "Visit a brand new country",
-      "Sing along at a live concert",
-      "Go for a late night drive",
-      "Try a really fancy restaurant"
+      "Take a trip together",
+      "Travel in the same train, coincidentally",
+      "Not fight with each other",
+      "Having ice cream after arguments",
+      "Being weird together",
+      "Getting closer to him together",
+      "Making sure the other person knows that he or she is loved"
     ]
   },
 
@@ -57,7 +55,7 @@ const CONFIG = {
     title: "Happy New year, My love!",
     subtitle: "play the song and read the letter",
     // The part of a YouTube link after "v=" . Example: for youtube.com/watch?v=abc123XYZ00 write "abc123XYZ00"
-    youtubeId: "",
+    youtubeId: "vA86QFrXoho",
     body: "Happy New Year, my love. When I look back at this past year, I feel so lucky that I got to spend it with you. Even on the busy days, you always found a way to make me feel close to you and cared for. Thank you for being my safe place, my favourite person to talk to, and the best part of so many ordinary days.\n\nAs we walk into 2027, my biggest wish is to make even more memories with you. I cannot wait for more late night calls, more songs shared, and all the little moments we have not lived yet. Whatever this year brings, I am happy that I get to face it with you by my side.\n\nI am also really proud of everything you did this year, and I will be right here cheering for whatever you try next. I promise to keep showing up with my whole heart, on the good days and the hard ones. Here is to us, and to a brighter year ahead. I love you so much.",
     signature: "Love, Your Name"
   }
