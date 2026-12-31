@@ -14,12 +14,12 @@ const CONFIG = {
   wrapped: {
     title: "Wrapped",
     subtitle: "A little Recap and Stats of Last Year",
-    togetherLabel: "BEEN TOGETHER FOR",  together: "00 months",
-    memoryLabel: "BEST CORE MEMORY TOGETHER", memory: "Our favourite trip",
-    phraseLabel: "WORD / PHRASE OF THE YEAR", phrase: "“ Your phrase here “",
-    showLabel: "OUR COMFORT SHOW", show: "Show name",
+    togetherLabel: "BEEN TOGETHER FOR",  together: "10 months",
+    memoryLabel: "BEST CORE MEMORY TOGETHER", memory: "Indore",
+    phraseLabel: "WORD / PHRASE OF THE YEAR", phrase: "My dear",
+    showLabel: "OUR COMFORT SHOW", show: "Nimai Pathshala classes",
     songsLabel: "OUR TOP THREE SOUNDTRACK OF THE YEAR 2026",
-    artists: ["Artist one", "Artist two", "Artist three"]
+    artists: ["Alag Asman · Anuv Jain", "Nimai Pathshala Anthem · Renuka Goswami", "Vrindavan Pyaro Vrindavan · Indresh G. Maharaj"]
   },
 
   highlights: {
@@ -40,7 +40,7 @@ const CONFIG = {
     title: "Bucket list",
     subtitle: "Our shared goals this New Year",
     items: [
-      "Have a sunset picnic together",
+      "Watch a sunset together",
       "Take a surprise weekend trip",
       "Make a full meal from scratch",
       "Redo our very first outing",
