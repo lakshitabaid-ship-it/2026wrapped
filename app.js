@@ -68,7 +68,7 @@ function loadPhotos(root) {
     const list = ['jpg','jpeg','png','webp','JPG','JPEG','PNG'];
     const next = i => {
       if (i >= list.length) return;
-      const url = `photos/${el.dataset.photo}.${list[i]}`, img = new Image();
+      const url = `${el.dataset.photo}.${list[i]}`, img = new Image();
       img.onload = () => { el.style.backgroundImage = `url("${url}")`; el.classList.add('loaded'); };
       img.onerror = () => next(i + 1);
       img.src = url;
@@ -208,7 +208,7 @@ function buildLetter() {
     ? `<iframe src="https://www.youtube.com/embed/${encodeURIComponent(l.youtubeId)}?playsinline=1&rel=0" title="Our song" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`
     : `<div class="novideo"><i></i>add your song in config.js</div>`;
   $('#p-letter').innerHTML = `<h1 class="a c title fade">${esc(l.title)}</h1><h2 class="a c fade">${esc(l.subtitle)}</h2>
-    <div class="a player fade" ${d(.2)}>${slotHTML('disc', '', 'disc fade')}<div class="video blur" ${d(.45)}>${video}</div></div>
+    <div class="a player fade" ${d(.2)}>${slotHTML('album1', '', 'disc fade')}<div class="video blur" ${d(.45)}>${video}</div></div>
     <div class="a rule fade" ${d(.6)}></div>
     <div class="mono" id="letterBody">${typed(l.body, .9, .01)}<p class="w" ${d(.9 + l.body.split(/\s+/).length * .01)}>${esc(l.signature)}</p></div>`;
   loadPhotos($('#p-letter'));
